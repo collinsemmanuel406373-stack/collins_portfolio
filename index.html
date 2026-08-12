@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio.log</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="chrome">
+      <div class="chrome-inner">
+        <div style="display: flex; align-items: center; gap: 16px">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="chrome-file"><b>portfolio.log</b> — read-only</div>
+        </div>
+        <nav class="chrome-nav">
+          <a href="#log">changelog</a>
+          <a href="#prs">projects</a>
+          <a href="#deps">stack</a>
+          <a href="#install">contact</a>
+        </nav>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <!-- ================= HERO ================= -->
+      <section
+        class="hero"
+        style="border-bottom: 1px solid var(--line); padding-bottom: 64px"
+      >
+        <div class="hero-eyebrow">
+          <span class="blink"></span> HEAD -&gt; main, tag:
+          open-to-opportunities
+        </div>
+        <h1 id="heroType"></h1>
+        <p class="hero-msg">
+          I'm <strong>Collins Emmanuel Chinonso</strong> — a Computer Science
+          student building web apps end to end:
+          <strong
+            >clean interfaces up front, real logic and databases behind
+            them.</strong
+          >
+        </p>
+        <div class="hero-meta">
+          <span><b>base:</b> Nigeria</span>
+          <span><b>focus:</b> web &amp; software development</span>
+          <span><b>status:</b> 400 Level, Computer Science</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#prs">git log --projects</a>
+          <a class="btn btn-ghost" href="#install">get in touch</a>
+        </div>
+      </section>
+
+      <!-- ================= CHANGELOG / CAREER ================= -->
+      <section id="log">
+        <div class="sec-head">
+          <span class="sec-tag">CHANGELOG</span>
+          <h2>career, by release</h2>
+          <div class="sec-rule"></div>
+        </div>
+
+        <div class="log-entry">
+          <div class="log-when">
+            <span class="v">v1.4.0</span>now — unreleased
+          </div>
+          <div>
+            <div class="log-title">
+              400 Level, B.Sc. Computer Science — University of Delta
+            </div>
+            <div class="log-role">
+              // in progress: web technologies, programming, databases
+            </div>
+            <div class="diff-list">
+              <div class="diff-line add">
+                <span class="mark">+</span> Six personal/practice projects
+                shipped across web, backend, and hardware.
+              </div>
+              <div class="diff-line chg">
+                <span class="mark">~</span> Moving from static frontends toward
+                full Flask + MySQL applications.
+              </div>
+              <div class="diff-line add">
+                <span class="mark">+</span> Learning Git/GitHub workflows and
+                UI/UX design in Figma alongside coursework.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="log-entry">
+          <div class="log-when"><span class="v">v1.0.0</span>~1 year</div>
+          <div>
+            <div class="log-title">
+              Computer Instructor, Victomyk Ultimate Computer College
+            </div>
+            <div class="log-role">// hands-on training, not just theory</div>
+            <div class="diff-list">
+              <div class="diff-line add">
+                <span class="mark">+</span> Taught essential computer
+                applications and digital skills to students.
+              </div>
+              <div class="diff-line add">
+                <span class="mark">+</span> Supported learners through common
+                productivity software, one problem at a time.
+              </div>
+              <div class="diff-line chg">
+                <span class="mark">~</span> Turned technical topics into plain,
+                practical instruction.
+              </div>
+              <div class="diff-line fix">
+                <span class="mark">-</span> Fixed the usual gap between "shown
+                once" and "actually understood."
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="log-entry">
+          <div class="log-when">
+            <span class="v">v0.1.0</span>initial commit
+          </div>
+          <div>
+            <div class="log-title">
+              Started Computer Science at University of Delta
+            </div>
+            <div class="log-role">
+              // where the interest in building things became a degree
+            </div>
+            <div class="diff-list">
+              <div class="diff-line add">
+                <span class="mark">+</span> First exposure to programming,
+                databases, and web fundamentals.
+              </div>
+              <div class="diff-line add">
+                <span class="mark">+</span> Picked up HTML/CSS early and never
+                really put them down.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS AS PULL REQUESTS ================= -->
+      <section id="prs">
+        <div class="sec-head">
+          <span class="sec-tag">MERGED</span>
+          <h2>selected projects</h2>
+          <div class="sec-rule"></div>
+        </div>
+
+        <div class="pr-grid">
+          <div class="pr-card">
+            <div class="pr-top">
+              <span class="pr-num">#06</span>
+              <span class="pr-title">Real Estate Management Platform</span>
+              <span class="pr-status">merged</span>
+            </div>
+            <p class="pr-desc">
+              A web app for real estate organizations to list available
+              properties, with an admin dashboard for managing assets and a
+              customer-facing side to browse listings and submit applications —
+              updates flow between both in real time.
+            </p>
+            <div class="pr-foot">
+              <div class="pr-tags">
+                <span>Python</span><span>Flask</span><span>MySQL</span
+                ><span>JavaScript</span>
+              </div>
+              <a class="pr-link" href="https://ishokselvino.netlify.app/"
+                >view diff →</a
+              >
+            </div>
+          </div>
+
+          <div class="pr-card">
+            <div class="pr-top">
+              <span class="pr-num">#05</span>
+              <span class="pr-title">Personal Finance Management Platform</span>
+              <span class="pr-status">merged</span>
+            </div>
+            <p class="pr-desc">
+              A finance app concept for tracking expenses, managing
+              subscriptions, and keeping recurring payments under control —
+              built around clear records and renewal reminders rather than
+              spreadsheets.
+            </p>
+            <div class="pr-foot">
+              <div class="pr-tags">
+                <span>Python</span><span>Flask</span><span>MySQL</span>
+              </div>
+              <a class="pr-link" href="#">view diff →</a>
+            </div>
+          </div>
+
+          <div class="pr-card">
+            <div class="pr-top">
+              <span class="pr-num">#04</span>
+              <span class="pr-title">Lono Consults Website</span>
+              <span class="pr-status">merged</span>
+            </div>
+            <p class="pr-desc">
+              Designed and developed a modern, responsive website for Lono
+              Consults, a technology-focused organization. The website was
+              created to establish a professional digital presence for the tech
+              hub, clearly communicate its services, showcase its brand, and
+              provide visitors with an intuitive way to explore the organization
+              online.
+            </p>
+            <div class="pr-foot">
+              <div class="pr-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>AOS</span><span>Swiper.js</span>
+              </div>
+              <a class="pr-link" href="https://lonoconsults.netlify.app/"
+                >view diff →</a
+              >
+            </div>
+          </div>
+
+          <div class="pr-card">
+            <div class="pr-top">
+              <span class="pr-num">#03</span>
+              <span class="pr-title">VARON WEARS E-Commerce Site</span>
+              <span class="pr-status">merged</span>
+            </div>
+            <p class="pr-desc">
+              A fashion e-commerce concept focused on a modern, professional
+              shopping experience — clean product presentation and a responsive
+              layout built to carry a brand, not just list items.
+            </p>
+            <div class="pr-foot">
+              <div class="pr-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a class="pr-link" href="#">view diff →</a>
+            </div>
+          </div>
+
+          <div class="pr-card">
+            <div class="pr-top">
+              <span class="pr-num">#02</span>
+              <span class="pr-title">Bike Tracking System</span>
+              <span class="pr-status">in progress</span>
+            </div>
+            <p class="pr-desc">
+              A hardware-meets-software concept: a GPS tracking device paired
+              with a mobile map interface, so a bike's location shows up live
+              rather than getting guessed at.
+            </p>
+            <div class="pr-foot">
+              <div class="pr-tags">
+                <span>GPS</span><span>Hardware</span><span>Mobile Mapping</span>
+              </div>
+              <a class="pr-link" href="#">view diff →</a>
+            </div>
+          </div>
+
+          <div class="pr-card">
+            <div class="pr-top">
+              <span class="pr-num">#01</span>
+              <span class="pr-title">This Portfolio</span>
+              <span class="pr-status">merged</span>
+            </div>
+            <p class="pr-desc">
+              The site you're looking at — a personal portfolio built to
+              showcase the work above with smooth animation and a responsive
+              layout, instead of a static resume PDF.
+            </p>
+            <div class="pr-foot">
+              <div class="pr-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>Flask</span>
+              </div>
+              <a class="pr-link" href="#">view diff →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= STACK AS DEPENDENCIES ================= -->
+      <section id="deps">
+        <div class="sec-head">
+          <span class="sec-tag">DEPENDENCIES</span>
+          <h2>package.json</h2>
+          <div class="sec-rule"></div>
+        </div>
+
+        <div class="pkg-box">
+          <div class="pkg-head">
+            "dependencies": {
+            <span style="color: var(--text-faint)"
+              >// hover a row to see how it's used</span
+            >
+            }
+          </div>
+          <div class="pkg-body" id="pkgBody">
+            <!-- rows injected by JS with data-hint -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT AS INSTALL ================= -->
+      <section id="install" style="border-bottom: none">
+        <div class="sec-head">
+          <span class="sec-tag">RUN</span>
+          <h2>get in touch</h2>
+          <div class="sec-rule"></div>
+        </div>
+
+        <div class="install-box">
+          <div class="install-line">
+            <span class="prompt">$</span>
+            <span class="cmd" id="installCmd"
+              >npm install collins-chinonso --save</span
+            >
+            <span
+              class="cursor"
+              style="
+                display: inline-block;
+                width: 8px;
+                height: 16px;
+                background: var(--green);
+                animation: blink 1s step-end infinite;
+              "
+            ></span>
+          </div>
+          <div class="install-out" id="installOut">
+            <div>
+              <span class="k">email</span> &nbsp;
+              <a href="mailto:collinsemmanuel406373@gmail.com"
+                >collinsemmanuel406373@gmail.com</a
+              >
+            </div>
+            <div>
+              <span class="k">github</span> &nbsp;
+              <a
+                href="https://github.com/collinsemmanuel406373-stack"
+                target="_blank"
+                rel="noopener"
+                >github.com/collinsemmanuel406373-stack</a
+              >
+            </div>
+            <div>
+              <span class="k">status</span> &nbsp; open to internships,
+              collaborations, and interesting problems
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      built by hand, no framework harmed &nbsp;·&nbsp; last commit: today
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
