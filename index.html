@@ -1,18 +1,26 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <link rel="stylesheet" href="style.css" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Collins Emmanuel Chinonso — Computer Science student & developer. Web development, software projects, and graphic design."
+    />
     <title>portfolio.log</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2315171b'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='58' font-weight='800' fill='%236fe3a4' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body id="top">
     <div class="chrome">
       <div class="chrome-inner">
         <div style="display: flex; align-items: center; gap: 16px">
@@ -34,27 +42,50 @@
         class="hero"
         style="border-bottom: 1px solid var(--line); padding-bottom: 64px"
       >
-        <div class="hero-eyebrow">
+        <div class="hero-eyebrow" style="position: relative; z-index: 1">
           <span class="blink"></span> HEAD -&gt; main, tag:
           open-to-opportunities
         </div>
-        <h1 id="heroType"></h1>
-        <p class="hero-msg">
-          I'm <strong>Collins Emmanuel Chinonso</strong> — a Computer Science
-          student building web apps end to end:
-          <strong
-            >clean interfaces up front, real logic and databases behind
-            them.</strong
-          >
-        </p>
-        <div class="hero-meta">
-          <span><b>base:</b> Nigeria</span>
-          <span><b>focus:</b> web &amp; software development</span>
-          <span><b>status:</b> 400 Level, Computer Science</span>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#prs">git log --projects</a>
-          <a class="btn btn-ghost" href="#install">get in touch</a>
+
+        <div class="terminal-window" style="position: relative; z-index: 1">
+          <div class="terminal-titlebar">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="tt-label">collins@dev — zsh</span>
+          </div>
+          <div class="terminal-body">
+            <div class="tline"><span class="prompt">$</span>whoami</div>
+            <h1 id="heroType"></h1>
+
+            <div class="tline"><span class="prompt">$</span>cat about.txt</div>
+            <p class="hero-msg">
+              I'm a Computer Science student building web apps end to end —
+              <strong
+                >clean interfaces up front, real logic and databases behind
+                them.</strong
+              >
+            </p>
+
+            <div class="tline"><span class="prompt">$</span>cat meta.txt</div>
+            <div class="hero-meta">
+              <span><b>base:</b> Nigeria</span>
+              <span><b>focus:</b> web development &amp; graphic design</span>
+              <span><b>status:</b> 400 Level, Computer Science</span>
+            </div>
+
+            <div class="tline">
+              <span class="prompt">$</span>./run --actions
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#prs">git log --projects</a>
+              <a class="btn btn-call" href="tel:+2349134743566"
+                ><span class="dot"></span>call now</a
+              >
+              <a class="btn btn-whatsapp" href="https://wa.me/2349134743566"
+                ><span class="dot dot-wa"></span>whatsapp</a
+              >
+              <a class="btn btn-ghost" href="#install">get in touch</a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -159,7 +190,7 @@
           <div class="pr-card">
             <div class="pr-top">
               <span class="pr-num">#06</span>
-              <span class="pr-title">Real Estate Management Platform</span>
+              <span class="pr-title">Ishokselvino Real Estate Company</span>
               <span class="pr-status">merged</span>
             </div>
             <p class="pr-desc">
@@ -182,45 +213,42 @@
           <div class="pr-card">
             <div class="pr-top">
               <span class="pr-num">#05</span>
-              <span class="pr-title">Personal Finance Management Platform</span>
+              <span class="pr-title">Lono Consults</span>
               <span class="pr-status">merged</span>
             </div>
             <p class="pr-desc">
-              A finance app concept for tracking expenses, managing
-              subscriptions, and keeping recurring payments under control —
-              built around clear records and renewal reminders rather than
-              spreadsheets.
+              A modern, responsive website for Lono Consults, a
+              technology-focused organization — built to give the tech hub a
+              professional digital presence, clearly communicate its services,
+              and let visitors explore the brand online.
             </p>
             <div class="pr-foot">
               <div class="pr-tags">
                 <span>Python</span><span>Flask</span><span>MySQL</span>
               </div>
-              <a class="pr-link" href="#">view diff →</a>
+              <a class="pr-link" href="https://lonoconsults.netlify.app/"
+                >view diff →</a
+              >
             </div>
           </div>
 
           <div class="pr-card">
             <div class="pr-top">
               <span class="pr-num">#04</span>
-              <span class="pr-title">Lono Consults Website</span>
+              <span class="pr-title">KOBZ FARM Website</span>
               <span class="pr-status">merged</span>
             </div>
             <p class="pr-desc">
-              Designed and developed a modern, responsive website for Lono
-              Consults, a technology-focused organization. The website was
-              created to establish a professional digital presence for the tech
-              hub, clearly communicate its services, showcase its brand, and
-              provide visitors with an intuitive way to explore the organization
-              online.
+              A responsive marketing site for an agricultural business — hero
+              section, product gallery, and scroll-triggered animation, tuned to
+              feel right on mobile, tablet, and desktop alike.
             </p>
             <div class="pr-foot">
               <div class="pr-tags">
                 <span>HTML</span><span>CSS</span><span>JavaScript</span
                 ><span>AOS</span><span>Swiper.js</span>
               </div>
-              <a class="pr-link" href="https://lonoconsults.netlify.app/"
-                >view diff →</a
-              >
+              <a class="pr-link" href="#">view diff →</a>
             </div>
           </div>
 
@@ -334,22 +362,44 @@
           <div class="install-out" id="installOut">
             <div>
               <span class="k">email</span> &nbsp;
-              <a href="mailto:collinsemmanuel406373@gmail.com"
-                >collinsemmanuel406373@gmail.com</a
+              <span
+                class="copy-field"
+                data-copy="collinsemmanuel406373@gmail.com"
+                >collinsemmanuel406373@gmail.com<span class="copied-flag"
+                  >copied ✓</span
+                ></span
+              >
+            </div>
+            <div>
+              <span class="k">phone</span> &nbsp;
+              <span class="copy-field" data-copy="08107700061"
+                >0810 770 0061<span class="copied-flag">copied ✓</span></span
+              >
+              <span style="color: var(--text-faint)">/</span>
+              <span class="copy-field" data-copy="09134743566"
+                >0913 474 3566<span class="copied-flag">copied ✓</span></span
               >
             </div>
             <div>
               <span class="k">github</span> &nbsp;
-              <a
-                href="https://github.com/collinsemmanuel406373-stack"
-                target="_blank"
-                rel="noopener"
+              <a href="https://github.com/collinsemmanuel406373-stack"
                 >github.com/collinsemmanuel406373-stack</a
+              >
+            </div>
+            <div>
+              <span class="k">linkedin</span> &nbsp;
+              <a href="https://www.linkedin.com/in/collins-emmanuel-948334429"
+                >linkedin.com/in/collins-emmanuel-948334429</a
               >
             </div>
             <div>
               <span class="k">status</span> &nbsp; open to internships,
               collaborations, and interesting problems
+            </div>
+            <div
+              style="font-size: 11px; color: var(--text-faint); margin-top: 2px"
+            >
+              click email or phone to copy
             </div>
           </div>
         </div>
@@ -358,6 +408,7 @@
 
     <footer>
       built by hand, no framework harmed &nbsp;·&nbsp; last commit: today
+      &nbsp;·&nbsp; <a href="#top" style="color: var(--green)">back to top ↑</a>
     </footer>
 
     <script src="script.js"></script>
